@@ -1,8 +1,8 @@
 "use client";
 
 import { useTransition } from "react";
-import type { OrderStatus } from "@/generated/prisma/enums";
 import { updateOrderStatus } from "./actions";
+import { OrderStatus } from "@/src/generated/prisma/enums";
 
 const STATUSES: OrderStatus[] = [
   "PENDING",
